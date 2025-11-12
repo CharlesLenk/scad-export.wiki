@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Home](SCAD-Export)
 * [API Documentation](api-documentation)
   * [export.py](api-documentation/export_py)
   * [export_config.py](api-documentation/export_config_py)
