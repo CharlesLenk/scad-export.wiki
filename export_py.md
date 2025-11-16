@@ -10,5 +10,5 @@ The `export()` function is invoked to export the configured exportables.
 
 |Field Name|Type|Default|Description|
 |-|-|-|-|
-|exportables|`Folder`|`N/A` (Required)|A [Folder](#folder) containing other [exportables](#exportablepy) to export.|
-|config|[ExportConfig](#exportconfig)|An [ExportConfig](#exportconfig) instance without additional parameters set.|System configuration and default values to use when exporting.|
+|exportables|`Folder`|`N/A` (Required)|A [Folder](exportable_py#folder) containing other [exportables](exportable_py) to export.|
+|config|[ExportConfig](export_config_py)|An [ExportConfig](export_config_py) instance without additional parameters set.|System configuration and default values to use when exporting.|

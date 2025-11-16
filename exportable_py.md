@@ -13,9 +13,9 @@ Supports exporting 3D models to the 3MF or STL formats.
 |Field Name|Type|Default|Description|
 |-|-|-|-|
 |name|`string`|`N/A` (Required)|The name of the part to export. This value is passed as an argument to the `.scad` export file as "name".|
-|file_name|`string`|The `name` formatted using the [output_naming_format](#exportconfig-parameters).|The name to use for the output file.|
+|file_name|`string`|The `name` formatted using the [output_naming_format](export_config_py#exportconfig-parameters).|The name to use for the output file.|
 |quantity|`integer`|`1`|The number of copies of the exported file to create. The copies are made using filesystem copy, rather than rendering the model multiple times.|
-|format|[ModelFormat](#modelformat)|[default_model_format](#exportconfig-parameters)|The output format to use for the model. To set the default for all models, set the [default_model_format](#exportconfig-parameters).|
+|format|[ModelFormat](#modelformat)|[default_model_format](export_config_py#exportconfig-parameters)|The output format to use for the model. To set the default for all models, set the [default_model_format](export_config_py#exportconfig-parameters).|
 |[any]|`string` or `number`|No default|Additional arguments can be defined dynamically and will be passed to your `.scad` file when rendering. For example, if you provide the argument "size = 5", then that's the same as having a variable in your `.scad` file called "size" with a value of "5".|
 
 ## Drawing
@@ -31,7 +31,7 @@ Supports exporting a 2D OpenSCAD project to the DXF format.
 |Field Name|Type|Default|Description|
 |-|-|-|-|
 |name|`string`|`N/A` (Required)|The name of the part to export. This value is passed as an argument to the `.scad` export file as "name".|
-|file_name|`string`|The `name` formatted using the [output_naming_format](#exportconfig-parameters).|The name to use for the output file.|
+|file_name|`string`|The `name` formatted using the [output_naming_format](export_config_py#exportconfig-parameters).|The name to use for the output file.|
 |quantity|`integer`|`1`|The number of copies of the exported file to create. The copies are made using filesystem copy, rather than rendering the model multiple times.|
 |[any]|`string` or `number`|No default|Additional arguments can be defined dynamically and will be passed to your `.scad` file when rendering. For example, if you provide the argument "size = 5", then that's the same as having a variable in your `.scad` file called "size" with a value of "5".|
 
@@ -49,9 +49,9 @@ Supports exporting an image of a model to the PNG format.
 |-|-|-|-|
 |name|`string`|`N/A` (Required)|The name of the part to export. This value is passed as an argument to the `.scad` export file as "name".|
 |camera_position|`string`|`N/A` (Required)|The camera position to use for the picture of the model. The camera coordinates can be found at the bottom of the OpenSCAD application window when previewing a model. To make copying the coordinates easier, a custom function like [echo cam](https://github.com/CharlesLenk/openscad-utilities/blob/main/render.scad#L18) can be used to output the camera position to the OpenSCAD console.|
-|file_name|`string`|The `name` formatted using the [output_naming_format](#exportconfig-parameters).|The name to use for the output file.|
-|image_size|[ImageSize](#imagesize)|[default_image_size](#exportconfig-parameters)|The resolution of the output image. If you want all images to use the same resolution, set the [default_image_size](#exportconfig-parameters).|
-|color_scheme|[ColorScheme](#colorscheme)|[default_image_color_scheme](#exportconfig-parameters)|Overrides the color scheme to use when taking the image. Supports all OpenSCAD color schemes. To set the default for all images, set the [default_image_color_scheme](#exportconfig-parameters).|
+|file_name|`string`|The `name` formatted using the [output_naming_format](export_config_py#exportconfig-parameters).|The name to use for the output file.|
+|image_size|[ImageSize](#imagesize)|[default_image_size](export_config_py#exportconfig-parameters)|The resolution of the output image. If you want all images to use the same resolution, set the [default_image_size](export_config_py#exportconfig-parameters).|
+|color_scheme|[ColorScheme](#colorscheme)|[default_image_color_scheme](export_config_py#exportconfig-parameters)|Overrides the color scheme to use when taking the image. Supports all OpenSCAD color schemes. To set the default for all images, set the [default_image_color_scheme](export_config_py#exportconfig-parameters).|
 |[any]|`string` or `number`|No default|Additional arguments can be defined dynamically and will be passed to your `.scad` file when rendering. For example, if you provide the argument "size = 5", then that's the same as having a variable in your `.scad` file called "size" with a value of "5".|
 
 ## Folder
@@ -66,7 +66,7 @@ Folders specify the folder structure that should be used for output files. Folde
 
 |Field Name|Type|Default|Description|
 |-|-|-|-|
-|name|`string`|`N/A` (Required)|The `name` of the folder. If the name includes any slash separators (`/`), a separate folder will be created for each segment of the name separated by slashes. The name will be formatted using the [output_naming_format](#exportconfig-parameters).|
+|name|`string`|`N/A` (Required)|The `name` of the folder. If the name includes any slash separators (`/`), a separate folder will be created for each segment of the name separated by slashes. The name will be formatted using the [output_naming_format](export_config_py#exportconfig-parameters).|
 |contents|`list`|`N/A` (Required)|A list of other exportable types, including [Models](#model), [Drawings](#drawing), [Images](#image), and nested Folders.|
 
 ## ModelFormat
