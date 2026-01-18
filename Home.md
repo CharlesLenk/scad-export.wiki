@@ -5,6 +5,7 @@ Exporting models in OpenSCAD is a manual process, which makes exporting a large 
 SCAD Export massively speeds up exporting complex projects by allowing the model and folder paths to be defined programmatically, and using multithreading to render models in parallel. Once configured, an export script can be run to rapidly export all models for a project into separate files and folders.
 
 The image below shows SCAD Export in action. The initial configurations only need to be selected once, and will be saved for future runs.
+
 ![use_example](https://github.com/user-attachments/assets/7e1cd678-79e1-44a6-be36-69f6129fae4c)
 
 # Documentation
